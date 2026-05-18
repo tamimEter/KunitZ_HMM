@@ -1,0 +1,52 @@
+output dir: mTM_result
+
+ ***************************************************************
+ *                 mTM-align (Version 20180725)                *
+ * An algorithm for multiple protein structure alignment (MSTA)*
+ * Reference: Dong, et al, Bioinformatics, 34: 1719-1725 (2018)*
+ * Please email your comments to: yangjy@nankai.edu.cn         *
+ ***************************************************************
+
+
+------------- Summary of your input -------------
+Input 19 structures: 1AALB.pdb, 1AAPA.pdb, 1G6XA.pdb, 1KNTA.pdb, 1T8LB.pdb, 1TFXD.pdb, 1YLCB.pdb, 1ZR0D.pdb, 2FI3I.pdb, 2ZJXB.pdb, 3L33H.pdb, 3P95E.pdb, 3TGJI.pdb, 3WNYI.pdb, 4DTGK.pdb, 4U30W.pdb, 5JB6B.pdb, 5YW1I.pdb, 8PTIA.pdb
+Average length: 56.7895
+
+
+------------- Summary of the MSTA  -------------
+Lcore: 43
+ccRMSD: 0.681772
+ccTM-score: 0.725101
+Lali: 54.4269
+RMSD: 0.828409
+TM-score: 0.901754
+
+
+------------- MSTA  -------------
+1AALB.pdb	-------RPDFC-LEPPYTGPCKARIIRYFYNAKAGLVQTFV-YGGCRA-KRNNFKSAEDAMRTCGG------
+1AAPA.pdb	-------VREVC-SEQAETGPCRAMISRWYFDVTEGKCAPFF-YGGCGG-NRNNFDTEEYCMAVCG-------
+1G6XA.pdb	-------RPDFC-LEPPYAGACRARIIRYFYNAKAGLCQTFV-YGGCRA-KRNNFKSAEDCLRTCGGA-----
+1KNTA.pdb	--------TDIC-KLPKDEGTCRDFILKWYYDPNTKSCARFW-YGGCGG-NENKFGSQKECEKVCA-------
+1T8LB.pdb	------MRPDFC-LEPPYTGPCMARIIRYFYNAKAGLCQTFV-YGGCRA-KRNNFKSAEDCLRTCGGA-----
+1TFXD.pdb	-------KPDFC-FLEEDPGICRGYITRYFYNNQTKQCERFK-YGGCLG-NMNNFETLEECKNICE-----DG
+1YLCB.pdb	-------RPDF--LEPPYTGPCKARIIRYFYNAKAGL-QTFV-YGGCRA-KRNNFKSAED-MRT-G-------
+1ZR0D.pdb	--PTGN-NAEIC-LLPLDYGPCRALLLRYYYDRYTQSCRQFL-YGGCEG-NANNFYTWEACDDACWRIE----
+2FI3I.pdb	RP-------DFC-LEPPYTGPSKARIIRYFYNAKAGLCQTFV-YGGSRA-KRNNFKSAEDCMRTCGGA-----
+2ZJXB.pdb	-------RPDFC-LEPPYTGPGKARIIRYFYNAKAGLAQTFV-YGGARA-KRNNFKSAEDALRTCGG------
+3L33H.pdb	----------VC-SEQAETGPCRAMISRWYFDVTEGKCAPFF-YGGCGG-NRNNFDTEEYCMAVC--------
+3P95E.pdb	-------RPDFC-LEPPYTGPCRADIIRYFYNAKAGLCQTFV-YGGCRA-KRNNFKSAEDCMRTCGGA-----
+3TGJI.pdb	-------RPDFC-LEPPYTGPCKARIIRYFYNAKAGLCQTFV-YGGCRA-KRNNFKSAEDCMRTCG-------
+3WNYI.pdb	-------RPAFC-LEPPYAGPGKARIIRYFYNAKAGAAQAFV-YGGVRA-KRNNFASAADALAACA-------
+4DTGK.pdb	------EKPDFC-FLEEDPGICRGYITRYFYNNQTKQCERFK-YGGCLG-NMNNFETLEECKNICED--GH--
+4U30W.pdb	--------A--CANLPIVRGPCRAFIQLWAFDAVKGKCVLFP-YGGCQG-NGNKFYSEKECREYCG-------
+5JB6B.pdb	-------RPAFC-LEAPYAGPGAAAIIRYFYNAAAGAAQAFV-YGGVAA-KRNNFASAADALAACAA------
+5YW1I.pdb	-------RPDFC-LEPPYTGPCKARMIRYFYNAKAGLCQPFV-YGGCRA-KRNNFKSSEDCMRTC--------
+8PTIA.pdb	-------RPDFC-LEPPYTGPCKARIIRYFYNAKAGLCQTFVGG-GC-RAKRNNFKSAEDCMRTCGGA-----
+
+The alignment in fasta format: result.fasta
+The superimposed structures in PDB format:  result.pdb
+The superimposed structures in common core region in PDB format:  cc.pdb
+The pairwise TM-score:  pairwise_TMscore.txt
+The pairwise RMSD:  pairwise_rmsd.txt
+The distance matrix: infile
+The pairwise superimposed structures: *_pair.pdb
